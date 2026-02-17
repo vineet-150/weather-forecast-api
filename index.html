@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Easy Tutorials</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="shortcut icon" href="weather.webp" type="image/x-icon">
+</head>
+<body>
+
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter city name "> <!--  //By default, browsers try to check spelling and show red underlines for words they think are wrong.
+But in many cases, this is not helpful. -->
+            <button><img src="loupe.png"</button>
+        </div>
+
+        <div class="error">
+            <p>Invalid city name</p>
+        </div>
+
+        <div class="weather">
+            <img src="weather.webp" class="weather-icon">
+            <h1 class="temp">22°C</h1>
+            <h2 class="city"> New York</h2>
+
+            <!--AQI-->
+            <div class="aqi"><p>AQI:-2</p></div>
+
+
+            <div class="details">
+                <!-- humidity -->
+                <div class="col">
+                    <img src="humidity.png">
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <!-- wind ka liya -->
+                <div class="col">
+                    <img src="wind.png">
+                    <div>
+                        <p class="wind">15km/hr</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+
+
+
+    
+</body>
+</html
